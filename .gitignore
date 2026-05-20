@@ -20,10 +20,10 @@ build/
 *.gguf
 *.onnx
 
-# Images (generated outputs — tracked separately under assets/)
-noisy_text.png
-vit_visualization.png
-vlm_trained_projector_visualization.png
+# Images (generated outputs at root — tracked separately under assets/)
+/noisy_text.png
+/vit_visualization.png
+/vlm_trained_projector_visualization.png
 
 # Env
 .env
