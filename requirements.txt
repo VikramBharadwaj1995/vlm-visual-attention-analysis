@@ -1,0 +1,9 @@
+torch>=2.0
+transformers>=4.41
+tokenizers>=0.19
+timm>=0.9
+scikit-learn
+matplotlib
+pillow
+accelerate
+numpy
